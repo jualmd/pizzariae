@@ -5,6 +5,7 @@ public class Usuario {
     private long id;
     private String nome;
     private String cpf;
+    private String email;
     private String senha;
     private String sexo;
     private String logradouro;

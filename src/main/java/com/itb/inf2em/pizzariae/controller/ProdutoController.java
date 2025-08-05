@@ -3,6 +3,7 @@ package com.itb.inf2em.pizzariae.controller;
 
 import com.itb.inf2em.pizzariae.model.entity.Categoria;
 import com.itb.inf2em.pizzariae.model.entity.Produto;
+import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
@@ -16,6 +17,7 @@ public class ProdutoController {
     private List<Produto> produtos = new ArrayList<Produto>();
 
 
+    @GetMapping
     public List<Produto> findAllProdutos() {
 
         Produto p1 = new Produto();
