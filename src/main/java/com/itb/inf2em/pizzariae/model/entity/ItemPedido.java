@@ -1,10 +1,21 @@
 package com.itb.inf2em.pizzariae.model.entity;
 
+
+import jakarta.persistence.*;
+
+
+
+@Entity
+@Table(name = "ItmPedido")
 public class ItemPedido {
 
-
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
     private long id;
+
+    @Column(nullable = false)
     private int quantidadeItem;
+    @Column(columnDefinition = "Decimal(5,2)", nullable = false)
     private double valorUnitario;
     private boolean codSstatus;
 

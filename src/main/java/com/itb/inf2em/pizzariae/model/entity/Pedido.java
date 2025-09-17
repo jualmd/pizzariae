@@ -2,13 +2,22 @@ package com.itb.inf2em.pizzariae.model.entity;
 
 import java.time.LocalDate;
 import java.time.LocalDateTime;
+import jakarta.persistence.*;
 
+@Entity
+@Table(name = "Pedido")
 public class Pedido {
 
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
     private long id;
+    @Column(columnDefinition = "DECIMAL(5,2)", nullable = false)
     private double ValorPedido;
+    @Column(nullable = false)
     private LocalDateTime dataHoraPedido;
+    @Column(nullable = true)
     private LocalDateTime dataHoraEntrega;
+    @Column(length = 20, nullable = false)
     private String status;
     private boolean codStatus;
 

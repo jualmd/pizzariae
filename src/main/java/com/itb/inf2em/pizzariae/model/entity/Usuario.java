@@ -1,19 +1,42 @@
 package com.itb.inf2em.pizzariae.model.entity;
 
+
+import jakarta.persistence.*;
+
+
+
+@Entity
+@Table(name = "Usuario")
 public class Usuario {
 
+
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
     private long id;
+    @Column(length = 100, nullable = false)
     private String nome;
+    @Column(length = 20, nullable = false)
     private String cpf;
+    @Column(length = 45, nullable = false)
     private String email;
+    @Column(length = 255, nullable = false)
     private String senha;
+    @Column(length = 20, nullable = false)
+    private String tipoUsuario;
+    @Column(length = 20, nullable = false)
     private String sexo;
+    @Column(length = 100, nullable = false)
     private String logradouro;
+    @Column(length = 10, nullable = false)
     private String cep;
+    @Column(length = 45, nullable = false)
     private String bairro;
+    @Column(length = 45, nullable = false)
     private String cidade;
+    @Column(length = 2, nullable = false)
     private String uf;
     private boolean codStatus;
+
 
     public String getNome() {
         return nome;
@@ -101,5 +124,21 @@ public class Usuario {
 
     public void setCodStatus(boolean codStatus) {
         this.codStatus = codStatus;
+    }
+
+    public String getTipoUsuario() {
+        return tipoUsuario;
+    }
+
+    public void setTipoUsuario(String tipoUsuario) {
+        this.tipoUsuario = tipoUsuario;
+    }
+
+    public String getEmail() {
+        return email;
+    }
+
+    public void setEmail(String email) {
+        this.email = email;
     }
 }
